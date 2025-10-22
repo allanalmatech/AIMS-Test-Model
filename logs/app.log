@@ -1,0 +1,178 @@
+2025-10-22 15:28:30,425 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 15:28:44,150 [INFO] Loading Excel...
+2025-10-22 15:28:44,414 [INFO] Inserting missing years...
+2025-10-22 15:28:44,416 [INFO] Running MICE imputation...
+2025-10-22 15:28:44,452 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 15:30:44,689 [INFO] Fitting models for module: Application 
+2025-10-22 15:30:45,442 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Application _predictions.xlsx
+2025-10-22 15:30:47,846 [INFO] Fitting models for module: Admision 
+2025-10-22 15:30:47,871 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Admision _predictions.xlsx
+2025-10-22 15:30:48,071 [INFO] Fitting models for module: Academic
+2025-10-22 15:30:48,162 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Academic_predictions.xlsx
+2025-10-22 15:30:48,356 [INFO] Fitting models for module: student Portal
+2025-10-22 15:30:49,845 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/student Portal_predictions.xlsx
+2025-10-22 15:30:50,053 [INFO] ✅ Summary saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/model_summary.xlsx
+2025-10-22 15:30:50,287 [INFO] Combined plot saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/combined_average.png
+2025-10-22 15:30:50,290 [INFO] ✅ Analysis complete.
+2025-10-22 15:32:48,511 [INFO] ✅ DOCX report generated: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_Reliability_Report.docx
+2025-10-22 15:36:38,680 [INFO] Loading Excel...
+2025-10-22 15:36:38,705 [INFO] Inserting missing years...
+2025-10-22 15:36:38,709 [INFO] Running MICE imputation...
+2025-10-22 15:36:38,749 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 15:37:12,568 [INFO] Loading Excel...
+2025-10-22 15:37:12,587 [INFO] Inserting missing years...
+2025-10-22 15:37:12,592 [INFO] Running MICE imputation...
+2025-10-22 15:37:12,632 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:12:33,044 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:12:38,984 [INFO] Loading Excel...
+2025-10-22 16:12:39,262 [INFO] Inserting missing years...
+2025-10-22 16:12:39,265 [INFO] Running MICE imputation...
+2025-10-22 16:12:39,304 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:12:45,727 [INFO] Fitting models for module: Application 
+2025-10-22 16:12:46,464 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Application _predictions.xlsx
+2025-10-22 16:12:47,347 [INFO] Fitting models for module: Admision 
+2025-10-22 16:12:47,377 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Admision _predictions.xlsx
+2025-10-22 16:12:47,564 [INFO] Fitting models for module: Academic
+2025-10-22 16:12:47,652 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Academic_predictions.xlsx
+2025-10-22 16:12:47,849 [INFO] Fitting models for module: student Portal
+2025-10-22 16:12:49,447 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/student Portal_predictions.xlsx
+2025-10-22 16:12:49,652 [INFO] ✅ Summary saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/model_summary.xlsx
+2025-10-22 16:12:49,916 [INFO] Combined plot saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/combined_average.png
+2025-10-22 16:12:49,918 [INFO] ✅ Analysis complete.
+2025-10-22 16:13:22,266 [INFO] Loading Excel...
+2025-10-22 16:13:22,308 [INFO] Inserting missing years...
+2025-10-22 16:13:22,313 [INFO] Running MICE imputation...
+2025-10-22 16:13:22,357 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:28:04,980 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:29:41,612 [INFO] Loading Excel...
+2025-10-22 16:29:41,946 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:29:41,946 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:29:41,950 [INFO] Running MICE (cross-feature) then linear time interpolation (smooth gaps)...
+2025-10-22 16:29:41,989 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:29:42,804 [INFO] Loading Excel...
+2025-10-22 16:29:42,842 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:29:42,843 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:29:42,846 [INFO] Running MICE (cross-feature) then linear time interpolation (smooth gaps)...
+2025-10-22 16:29:42,886 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:30:22,760 [INFO] Loading Excel...
+2025-10-22 16:30:22,796 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:30:22,798 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:30:22,806 [INFO] Running MICE (cross-feature) then linear time interpolation (smooth gaps)...
+2025-10-22 16:30:22,848 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:31:15,700 [INFO] Fitting models for module: Application 
+2025-10-22 16:31:16,500 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Application _predictions.xlsx
+2025-10-22 16:31:16,978 [INFO] Fitting models for module: Admision 
+2025-10-22 16:31:17,004 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Admision _predictions.xlsx
+2025-10-22 16:31:17,172 [INFO] Fitting models for module: Academic
+2025-10-22 16:31:17,264 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Academic_predictions.xlsx
+2025-10-22 16:31:17,427 [INFO] Fitting models for module: student Portal
+2025-10-22 16:31:18,892 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/student Portal_predictions.xlsx
+2025-10-22 16:31:19,064 [INFO] ✅ Summary saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/model_summary.xlsx
+2025-10-22 16:31:19,265 [INFO] Combined plot saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/combined_average.png
+2025-10-22 16:31:19,268 [INFO] ✅ Analysis complete.
+2025-10-22 16:31:58,723 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:32:02,802 [INFO] Loading Excel...
+2025-10-22 16:32:03,127 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:32:03,128 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:32:03,131 [INFO] Running MICE (cross-feature) then linear time interpolation (smooth gaps)...
+2025-10-22 16:32:03,174 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:38:34,225 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:38:36,884 [INFO] Loading Excel...
+2025-10-22 16:38:37,163 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:38:37,165 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:38:37,169 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 16:38:37,232 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:38:51,646 [INFO] Loading Excel...
+2025-10-22 16:38:51,687 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:38:51,690 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:38:51,694 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 16:38:51,745 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:44:43,990 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:44:47,071 [INFO] Loading Excel...
+2025-10-22 16:44:47,120 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:44:47,121 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:44:47,125 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 16:44:47,192 [ERROR] ERROR: '__observed__'
+2025-10-22 16:44:47,199 [ERROR] Traceback (most recent call last):
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/.venv/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3812, in get_loc
+    return self._engine.get_loc(casted_key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pandas/_libs/index.pyx", line 167, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/index.pyx", line 196, in pandas._libs.index.IndexEngine.get_loc
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7088, in pandas._libs.hashtable.PyObjectHashTable.get_item
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7096, in pandas._libs.hashtable.PyObjectHashTable.get_item
+KeyError: '__observed__'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/app.py", line 64, in _safe_run
+    func()
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/app.py", line 97, in _clean_work
+    save_with_highlight(df3, out_clean)
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/modules/cleaning.py", line 19, in save_with_highlight
+    for i, is_obs in enumerate(df[observed_flag], start=2):
+                               ~~^^^^^^^^^^^^^^^
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/.venv/lib/python3.11/site-packages/pandas/core/frame.py", line 4113, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/.venv/lib/python3.11/site-packages/pandas/core/indexes/base.py", line 3819, in get_loc
+    raise KeyError(key) from err
+KeyError: '__observed__'
+
+2025-10-22 16:46:47,236 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:46:51,265 [INFO] Loading Excel...
+2025-10-22 16:46:51,309 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:46:51,310 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:46:51,315 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 16:46:51,396 [INFO] ✅ Cleaned data saved and highlighted: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 16:52:10,041 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:52:13,119 [INFO] Loading Excel...
+2025-10-22 16:52:13,445 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:52:13,445 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:52:13,449 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 16:52:13,487 [ERROR] ERROR: name 'save_with_highlight' is not defined
+2025-10-22 16:52:13,490 [ERROR] Traceback (most recent call last):
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/app.py", line 64, in _safe_run
+    func()
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/app.py", line 98, in _clean_work
+    save_with_highlight(df3, out_clean)
+    ^^^^^^^^^^^^^^^^^^^
+NameError: name 'save_with_highlight' is not defined
+
+2025-10-22 16:53:35,303 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:53:37,913 [INFO] Loading Excel...
+2025-10-22 16:53:38,205 [INFO] Columns detected: ['year', 'Application ', 'Admision ', 'Academic', 'student Portal']
+2025-10-22 16:53:38,207 [INFO] Inserting missing years (continuous timeline)...
+2025-10-22 16:53:38,211 [INFO] Running MICE (cross-feature) then linear time interpolation (smooth gaps)...
+2025-10-22 16:53:38,213 [ERROR] ERROR: name 'mice_impute' is not defined
+2025-10-22 16:53:38,215 [ERROR] Traceback (most recent call last):
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/app.py", line 64, in _safe_run
+    func()
+  File "/media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/app.py", line 94, in _clean_work
+    df3 = mice_impute(df2, year_col="year", random_state=0, max_iter=20)
+          ^^^^^^^^^^^
+NameError: name 'mice_impute' is not defined
+
+2025-10-22 16:55:15,825 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 16:55:19,462 [INFO] Loading Excel...
+2025-10-22 16:55:19,745 [INFO] Inserting missing years...
+2025-10-22 16:55:19,748 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 16:55:19,795 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 17:05:37,171 [INFO] Selected file: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Summary_data_system_Failures.xlsx
+2025-10-22 17:05:42,015 [INFO] Loading Excel...
+2025-10-22 17:05:42,305 [INFO] Inserting missing years...
+2025-10-22 17:05:42,309 [INFO] Running MICE on observed years, then time interpolation on gaps...
+2025-10-22 17:05:42,362 [INFO] ✅ Cleaned data saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_failures_cleaned.xlsx
+2025-10-22 17:06:06,669 [INFO] Fitting models for module: Application 
+2025-10-22 17:06:07,274 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Application _predictions.xlsx
+2025-10-22 17:06:08,138 [INFO] Fitting models for module: Admision 
+2025-10-22 17:06:08,162 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Admision _predictions.xlsx
+2025-10-22 17:06:08,341 [INFO] Fitting models for module: Academic
+2025-10-22 17:06:08,387 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/Academic_predictions.xlsx
+2025-10-22 17:06:08,581 [INFO] Fitting models for module: student Portal
+2025-10-22 17:06:09,604 [INFO] Saved predictions: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/student Portal_predictions.xlsx
+2025-10-22 17:06:09,803 [INFO] ✅ Summary saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/model_summary.xlsx
+2025-10-22 17:06:10,040 [INFO] Combined plot saved: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/combined_average.png
+2025-10-22 17:06:10,041 [INFO] ✅ Analysis complete.
+2025-10-22 17:06:48,954 [INFO] ✅ DOCX report generated: /media/almatechboss/School Work/BSE III/Sem 1/Reliability and Testing Dr. Simon Kawuma/grp work/model/Model II/outputs/AIMS_Reliability_Report.docx
